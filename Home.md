@@ -1,12 +1,12 @@
 # Sulong (GraalVM 1.0.0-rc1)
-* 100-Cranium: Missing i1 to float cast
-* armon-libart: Missing @llvm.x86.sse2.pmovmskb.128 builtin
+* 100-Cranium: Missing i1 to float cast (https://github.com/graalvm/sulong/issues/846)
+* armon-libart: Missing @llvm.x86.sse2.pmovmskb.128 builtin (https://github.com/graalvm/sulong/issues/845)
 * dbalmain-ferret: External function @frt_dummy_free cannot be found not found
-* ferreiradaselva-mathc: extractvalue does not support <2 x float>
-* lemire-simdcomp: Missing builtin @llvm.x86.sse2.pslli.d
-* setjmp/longjmp: msteinbeck-tinyspline
-* paladin-t-my_basic: Missing i1 to float cast
-* prideout-heman: Missing i1 to float cast
+* ferreiradaselva-mathc: extractvalue does not support <2 x float> (https://github.com/graalvm/sulong/issues/848)
+* lemire-simdcomp: Missing builtin @llvm.x86.sse2.pslli.d (https://github.com/graalvm/sulong/issues/847)
+* msteinbeck-tinyspline: setjmp/longjmp
+* paladin-t-my_basic: Missing i1 to float cast (https://github.com/graalvm/sulong/issues/846)
+* prideout-heman: Missing i1 to float cast (https://github.com/graalvm/sulong/issues/846)
 * wbhart-bsdnt: timeout
 * yosefk-checkedthreads: ERROR: pthread_cond_init is unsupported!
 
