@@ -1,3 +1,15 @@
+# Sulong (GraalVM 1.0.0-rc1)
+* 100-Cranium: Missing i1 to float cast
+* armon-libart: Missing @llvm.x86.sse2.pmovmskb.128 builtin
+* dbalmain-ferret: External function @frt_dummy_free cannot be found not found
+* ferreiradaselva-mathc: extractvalue does not support <2 x float>
+* lemire-simdcomp: Missing builtin @llvm.x86.sse2.pslli.d
+* setjmp/longjmp: msteinbeck-tinyspline
+* paladin-t-my_basic: Missing i1 to float cast
+* prideout-heman: Missing i1 to float cast
+* wbhart-bsdnt: timeout
+* yosefk-checkedthreads: ERROR: pthread_cond_init is unsupported!
+
 # Tiny C Compiler 0.9.27
 ## Compile-time build fails
 * andikleen-snappy-c_test: unsupported builtin `__builtin_ctz`
